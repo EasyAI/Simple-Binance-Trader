@@ -35,7 +35,7 @@ This is a simple binance trader that uses the REST api and sockets to allow auto
 - UPDATE_BNB_BALANCE - Automatically update the BNB balance when low (for trading fees, only applicable to real trading)
 - TRADER_INTERVAL - Interval used for the trader (1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 6h, 8h, 12h, 1d, 3d).
 - TRADING_CURRENCY - The currency max the trader will use (in the quote key) also note this scales up with the number of markets i.e. 2 pairs each market will have 0.0015 as their trading currency pair.
-- TRADING_MARKETS - The markets that are being traded and seperate with ',' (BTC-ETH,BTC-NEO)
+- TRADING_MARKETS - The markets that are being traded and separate with ',' (BTC-ETH,BTC-NEO)
 - HOST_IP - The host IP for the web UI (if left blank default is 127.0.0.1)
 - HOST_PORT - The host port for the web UI (if left blank default is 5000)
 - MAX_CANDLES - Max candles the trader will use (if left brank default is 500)
