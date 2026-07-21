@@ -35,7 +35,7 @@ TRADER_INTERVAL=15m
 # The currency max the trader will use (in BTC) also note this scales up with the number of markets i.e. 2 pairs each market will have 0.0015 as their trading currency pair.
 TRADING_CURRENCY=0.002
 
-# The markets that will be traded (currently only BTC markets) seperate markets with a , for multi market trading.
+# The markets that will be traded (currently only BTC markets) separate markets with a , for multi market trading.
 TRADING_MARKETS=BTC-ETH,BTC-LTC
 
 # Configuration for the webapp (default if left blank is IP=127.0.0.1, Port=5000)
@@ -114,4 +114,3 @@ if __name__ == '__main__':
         with open(SETTINGS_FILE_NAME, 'w') as f:
             f.write(DEFAULT_SETTINGS_DATA)
         print('Created settings.conf file.')
-
